@@ -1,0 +1,19 @@
+{
+  "name": "email-password-validator",
+  "version": "1.0.1",
+  "description": "A simple npm package for validating email, password, names, and custom fields.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --dts",
+    "test": "jest"
+  },
+  "keywords": [
+    "validator",
+    "email",
+    "password",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
